@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="az">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Todo Battle ⚔️</h1>
+      <div class="user-select">
+        <label for="userIdInput">Name:</label>
+        <input id="userIdInput" type="text" placeholder="type user name or leave blank for demo" />
+        <button id="loadBtn">Load</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <aside class="left-col">
+        <div id="userCard" class="card"></div>
+        <div id="achievements" class="card">
+          <h2>Achievements</h2>
+          <div id="achList" class="ach-grid"></div>
+        </div>
+        <div id="dailyQuestCard" class="card">
+          <h2>Daily Quest ⭐</h2>
+          <div id="dailyQuest">
+            Loading today's quest...
+          </div>
+        </div>
+
+      </aside>
+
+      <section class="center-col">
+        <div class="card create-card">
+          <h2>Create Todo</h2>
+          <form id="createForm">
+            <input id="title" required placeholder="Todo title" />
+            <textarea id="desc" placeholder="Description (optional)"></textarea>
+            <div class="row">
+              <select id="priority">
+                <option value="low">Low (10 XP)</option>
+                <option value="medium">Medium (20 XP)</option>
+                <option value="high">High (30 XP)</option>
+              </select>
+              <button type="submit">Add</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="todos" class="card">
+          <h2>Todo List</h2>
+          <ul id="todoList" class="todo-list"></ul>
+        </div>
+      </section>
+
+      <aside class="right-col">
+        <div id="progress" class="card">
+          <h2>Progress</h2>
+          <div class="progress-wrapper">
+            <div id="progressBar" class="progress-bar">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <div id="progressText" class="muted">0 / 0 XP</div>
+          </div>
+        </div>
+
+        <div id="info" class="card">
+          <h2>Info</h2>
+          <p class="muted">
+            Streak bonus: 7d → +50%, 14d → +100%, 30d → +200%.
+          </p>
+          <p class="muted">
+            Levels: 1→100 XP, 2→250 XP, 3→500 XP, 4→1000 XP.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <small>Made for Todo Battle tasks — demo frontend (vanilla JS)</small>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>
